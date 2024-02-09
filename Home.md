@@ -2,10 +2,10 @@
  1. Open your terminal.
  2. Navigate to the project directory.
  3. Run the following commands:
-    a) bundle install
-    b) rails db:create
-    c) rails db:migrate
-    d) rails s
+#     a) bundle install
+#     b) rails db:create
+#     c) rails db:migrate
+#     d) rails s
 These commands will install dependencies, set up the database, and start the Rails server.
 
 For running the test cases, use the following command:
